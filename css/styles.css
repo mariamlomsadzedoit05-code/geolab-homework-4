@@ -1,0 +1,15 @@
+*{
+    background-color: rgb(253, 253, 253);
+}
+
+.header-text {
+    color:#32343A;
+    font-size: 48px;
+    font-weight: 600; 
+    text-align: center;
+}
+
+.card-1 {
+    align-items: center;
+
+}
