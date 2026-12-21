@@ -1,15 +1,98 @@
-*{
-    background-color: rgb(253, 253, 253);
+body {
+  background-color: rgb(188, 183, 183);
 }
 
 .header-text {
-    color:#32343A;
-    font-size: 48px;
-    font-weight: 600; 
-    text-align: center;
+  color: #32343a;
+  font-size: 48px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.main-section {
+  display: inline-block;
 }
 
 .card-1 {
-    align-items: center;
+  display: inline-block;
+  background-color: #ffffff;
+  border-radius: 10px;
+}
 
+.user {
+  margin: 20px 152px 16px 20px;
+}
+
+.user-name {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.user-information {
+  margin: 0px 20px 16px 20px;
+}
+
+.card-1-heading {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.card-1-information {
+  font-size: 16px;
+  font-weight: 400;
+  color: #71747b;
+}
+
+.more-information {
+  color: #1b54fe;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 16px 0px 20px 0px;
+}
+
+.card-2 {
+  border: solid 2px white;
+  display: inline-block;
+  background-color: #ffffff;
+  border-radius: 10px;
+}
+
+.information-card {
+  margin: 24px 0px 32px 20px;
+}
+
+.card-2-heading {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.card-2-information {
+  color: #71747b;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.button {
+  margin: 32px 0px 24px 0px;
+}
+
+.btn-cancel {
+  color: #71747b;
+  font-weight: 600;
+  font-size: 16px;
+  border: solid 1px;
+  border-radius: 6px;
+  padding: 12px 54px;
+  margin: 0px 16px 0px 20px;
+}
+
+.btn-confirm {
+  background-color: #32343a;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: 6px;
+  padding: 12px 49.5px;
+  margin-right: 128px;
 }
